@@ -170,8 +170,8 @@
   /* Phones (Figma "Mobile - Formula" overlay): 8px frame, × then a full-height panel filling the rest; applies to both overlays */
   @media (max-width:767px){
     .ov{padding:8px}
-    .ov-slide{transform:translateX(calc(100% + 8px))}
-    .ov-panel{width:calc(100vw - 64px);max-width:none;height:calc(100vh - 16px);height:calc(100dvh - 16px)}   /* 329 on a 393 screen */
+    .ov-slide{flex:1 1 auto;min-width:0;transform:translateX(calc(100% + 8px))}   /* × hugs the left edge, panel fills the rest */
+    .ov-panel{flex:1 1 auto;width:auto;max-width:none;height:calc(100vh - 16px);height:calc(100dvh - 16px)}
     .ov-top h3{font-size:24px;line-height:1.1;letter-spacing:-.24px}
     .ov-top p{max-width:none}
     .ov-panel{scrollbar-width:none;-ms-overflow-style:none}   /* still scrolls, no visible bar */
