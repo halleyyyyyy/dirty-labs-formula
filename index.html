@@ -186,7 +186,7 @@
      768–1259  circle left, feature cards right
      <768      stacked, feature cards
      No transform/opacity/z-index on .bio: the leader lines blend (difference) with the circle behind them. */
-  .bio{position:relative;margin-bottom:240px;padding:0 16px;
+  .bio{position:relative;margin-bottom:96px;padding:0 16px;
     display:grid;grid-template-columns:380px 1fr 380px;grid-template-areas:"head head head" "left circle right";
     column-gap:32px;row-gap:32px}
   .bio-head{grid-area:head;display:flex;flex-direction:column;gap:12px}
@@ -251,13 +251,14 @@
   /* Mobile / stacked: kicks in at 899px so small tablets get it too.
      The circle is capped at 560px (and centred) so it doesn't get huge on wider stacked screens. */
   @media (max-width:899px){
-    .bio{margin-bottom:120px;grid-template-columns:1fr;grid-template-areas:"head" "circle" "left" "right"}
+    .bio{grid-template-columns:1fr;grid-template-areas:"head" "circle" "left" "right"}
     .bio-head{margin-bottom:22px}
     .bio-circle{width:min(100%,560px);justify-self:center;grid-row:auto;margin-bottom:22px;position:relative;top:auto}
     .bio-head h2{font-size:32px;line-height:1.05}
   }
   @media (max-width:767px){
     main{padding-top:64px}
+    .bio{margin-bottom:64px}   /* space between modules on phones */
   }
 </style>
 </head>
